@@ -1,0 +1,387 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff3f7">
+  <title>The Meme Clinic™</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="floaties" aria-hidden="true"></div>
+
+  <main class="site">
+    <header class="topline">
+      <span>🏥 THE MEME CLINIC™</span>
+      <span class="stamp">OFFICIAL-ISH</span>
+    </header>
+
+    <section class="clinic">
+
+      <div class="intro">
+        <span class="tag">CASE FILE: ONE (1) SICK HUMAN</span>
+
+        <div class="dogtor" aria-hidden="true">🐶🩺</div>
+
+        <h1>Welcome to<br><em>the Meme Clinic.</em></h1>
+
+        <p>A completely unserious check-up, conducted by very concerned dogs.</p>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div class="progress-label" id="progressLabel">
+        Patient's patience: 0%
+      </div>
+
+      <!-- OPENING SCREEN -->
+      <section class="screen active" data-screen="0">
+
+        <div class="notice">
+          <strong>🚨 MEDICAL BREAKING NEWS</strong>
+          <br>
+          A certain human has been feeling unwell. The Dogtor has been dispatched. Please remain in your blanket.
+        </div>
+
+        <button type="button" class="primary" data-next="1">
+          BEGIN EXTREMELY IMPORTANT NONSENSE →
+        </button>
+
+      </section>
+
+      <!-- QUESTION 1 -->
+      <section class="screen" data-screen="1">
+
+        <h2>1. How is the tiny human doing?</h2>
+        <p class="muted">Choose your current operating system.</p>
+
+        <div class="emoji-big">🫠</div>
+
+        <div class="choices">
+
+          <button type="button" data-answer="1" data-value="Slightly less terrible">
+            ☀️ Slightly less terrible
+          </button>
+
+          <button type="button" data-answer="1" data-value="Windows has stopped responding">
+            💻 Windows has stopped responding
+          </button>
+
+          <button type="button" data-answer="1" data-value="I have become soup">
+            🥣 I have become soup
+          </button>
+
+          <button type="button" data-answer="1" data-value="Potato mode activated">
+            🥔 Potato mode activated
+          </button>
+
+        </div>
+      </section>
+
+      <!-- QUESTION 2 -->
+      <section class="screen" data-screen="2">
+
+        <h2>2. Hydration inspection.</h2>
+        <p class="muted">Have you consumed water, or are you photosynthesising?</p>
+
+        <div class="emoji-big">🚰👁️👄👁️</div>
+
+        <div class="choices">
+
+          <button type="button" data-answer="2" data-value="Responsible aquatic mammal">
+            💧 I am a responsible aquatic mammal
+          </button>
+
+          <button type="button" data-answer="2" data-value="Water bottle negotiations ongoing">
+            🤝 The water bottle and I are negotiating
+          </button>
+
+          <button type="button" data-answer="2" data-value="Reminder received">
+            🫡 Reminder received, boss
+          </button>
+
+        </div>
+      </section>
+
+      <!-- QUESTION 3 -->
+      <section class="screen" data-screen="3">
+
+        <h2>3. Blanket situation report.</h2>
+        <p class="muted">This information is vital to the council.</p>
+
+        <div class="emoji-big">🌯</div>
+
+        <div class="choices">
+
+          <button type="button" data-answer="3" data-value="One blanket. Civilised.">
+            🛏️ One blanket. Civilised.
+          </button>
+
+          <button type="button" data-answer="3" data-value="Burrito form achieved">
+            🌯 Three blankets. Burrito form achieved.
+          </button>
+
+          <button type="button" data-answer="3" data-value="Blanket fortress established">
+            🏰 Blanket fortress. No visitors.
+          </button>
+
+        </div>
+      </section>
+
+      <!-- QUESTION 4 -->
+      <section class="screen" data-screen="4">
+
+        <h2>4. Mood scan.</h2>
+        <p class="muted">Current emotional support animal?</p>
+
+        <div class="emoji-big">🐈‍⬛</div>
+
+        <div class="choices">
+
+          <button type="button" data-answer="4" data-value="Sleepy potato">
+            🥔 A sleepy potato
+          </button>
+
+          <button type="button" data-answer="4" data-value="Grumpy cloud">
+            🌧️ A grumpy cloud
+          </button>
+
+          <button type="button" data-answer="4" data-value="Tiny creature doing its best">
+            🐸 A tiny creature doing its best
+          </button>
+
+          <button type="button" data-answer="4" data-value="Skipped this question">
+            🫣 I would like to skip this question
+          </button>
+
+        </div>
+      </section>
+
+      <!-- DOGTOR'S DIAGNOSIS -->
+      <section class="screen" data-screen="5">
+
+        <div class="center">
+
+          <div class="dogtor pop">🐶🩺</div>
+
+          <span class="tag">THE DOGTOR HAS REVIEWED THE DATA</span>
+
+          <h2>
+            Diagnosis: a severe case of<br>
+            being unwell.
+          </h2>
+
+        </div>
+
+        <div class="report">
+
+          <strong>📋 Official findings</strong>
+
+          <ul>
+            <li id="finding1">Patient is running on 2% battery.</li>
+            <li id="finding2">Blanket usage is within acceptable limits.</li>
+            <li id="finding3">Brain has temporarily switched to potato mode.</li>
+            <li>The Dogtor is concerned but remains fluffy.</li>
+          </ul>
+
+          <strong>🧾 Prescription:</strong>
+          rest, fluids, and absolutely no productivity guilt.
+
+          <br>
+
+          <small>
+            Disclaimer: this dog has no medical qualifications. Follow real medical advice.
+          </small>
+
+        </div>
+
+        <button type="button" class="primary pink" data-next="6">
+          I WOULD LIKE TO FILE A COMPLAINT AGAINST MY FEVER →
+        </button>
+
+      </section>
+
+      <!-- FEVER COMPLAINT -->
+      <section class="screen" data-screen="6">
+
+        <h2>⚖️ The Fever Complaint Department</h2>
+
+        <p class="muted">
+          Your complaint has been forwarded to the highest authority.
+        </p>
+
+        <div class="notice center">
+
+          <div class="emoji-big">🐕‍🦺📢</div>
+
+          <strong>THE DOG COUNCIL HAS RULED:</strong>
+
+          <p>
+            Who authorised this fever?
+            <br>
+            This is a violation of the blanket treaty.
+            <br>
+            Fever: kindly log off.
+          </p>
+
+        </div>
+
+        <button type="button" class="primary" data-next="7">
+          RELEASE THE MEME OVERDOSE 💥
+        </button>
+
+      </section>
+
+      <!-- MEME OVERDOSE -->
+      <section class="screen" data-screen="7">
+
+        <h2>💥 Meme overdose</h2>
+
+        <p class="muted">
+          Four (4) highly concentrated doses of internet nonsense.
+        </p>
+
+        <div class="meme-grid">
+
+          <article class="meme-card">
+
+            <img
+              src="assets/fog-vs-mist.png"
+              alt="Two dogs: one tried to catch fog, the other corrects him to mist"
+            >
+
+            <p>
+              <b>Scientific breakthrough.</b>
+              <br>
+              Dogtor's vocabulary test: passed-ish.
+            </p>
+
+          </article>
+
+          <article class="meme-card">
+
+            <img
+              src="assets/dramatic-dog.png"
+              alt="A dramatic dog face with manga-style action lines"
+            >
+
+            <p>
+              <b>When the thermometer says 1° higher.</b>
+              <br>
+              THE PLOT THICKENS.
+            </p>
+
+          </article>
+
+          <article class="meme-card">
+
+            <img
+              src="assets/brooklyn-scream.png"
+              alt="A shocked sitcom character screaming"
+            >
+
+            <p>
+              <b>Me hearing the fever is still here:</b>
+              <br>
+              THIS IS A CODE RED.
+            </p>
+
+          </article>
+
+          <article class="meme-card">
+
+            <img
+              src="assets/jagger-spiderman.png"
+              alt="Spider-Man doing a dance pose with the caption I've got the moves like Jagger"
+            >
+
+            <p>
+              <b>Doctor's orders:</b>
+              <br>
+              one (1) silly dance, if you feel up to it. Otherwise, nap.
+            </p>
+
+          </article>
+
+        </div>
+
+        <div class="notice center">
+          Meme infusion complete. Side effects may include a tiny smile and an involuntary snort.
+        </div>
+
+        <button type="button" class="primary" data-next="8">
+          ONE LAST THING…
+        </button>
+
+      </section>
+
+      <!-- FINAL CARING MESSAGE -->
+      <section class="screen" data-screen="8">
+
+        <div class="final-note">
+
+          <div class="dogtor">🐾</div>
+
+          <h2>Okay, jokes aside…</h2>
+
+          <p>
+            I hope you feel better soon.
+            <br>
+            Take your time, get some rest, and don't worry about anything else for a while.
+          </p>
+
+          <p>
+            <strong>The memes will be here when you return.</strong>
+          </p>
+
+          <p>Take care of yourself, okay? 🌷</p>
+
+        </div>
+
+        <button type="button" class="primary pink" id="finalMemeBtn">
+          THE DOGTOR HAS ONE FINAL MESSAGE 🐶💌
+        </button>
+
+        <div class="footer">
+          Made by a concerned human. Supervised by several unqualified dogs.
+        </div>
+
+      </section>
+
+    </section>
+  </main>
+
+  <!-- FINAL MEME POPUP -->
+  <div
+    class="modal"
+    id="memeModal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="The Dogtor's final meme"
+  >
+
+    <div class="modal-box">
+
+      <button type="button" class="close" id="closeMeme" aria-label="Close">
+        ×
+      </button>
+
+      <img
+        src="assets/wholesome-checkin-dog.png"
+        alt="Wholesome four-panel dog meme: hi there, checking in, hope you're doing okay, and proud of how hard you're trying"
+      >
+
+      <p>🐶 Message delivered. Dogtor out.</p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
